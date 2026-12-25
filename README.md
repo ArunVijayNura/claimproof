@@ -2,6 +2,8 @@
 
 **Every claim in an ad needs a receipt.** ClaimProof reads ad copy line by line and shows the approved fact that proves each claim, or stops the ad.
 
+**[▶ Try it live](https://claimproof.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/claimproof/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/claimproof/actions/workflows/ci.yml)
+
 ![An ad checked line by line](docs/img/check.png)
 
 > "Strideon" is a made-up fitness app. Its facts, prices and studies are fictional.
