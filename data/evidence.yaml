@@ -1,0 +1,34 @@
+# Evidence library for "Strideon", a made-up fitness app. Every fact, study and price here is fictional.
+# until: last day the evidence may be used. markets: where it applies (empty = everywhere).
+- {id: E01, title: Free plan, text: "The free plan includes step tracking, 25 guided workouts and one training plan. No card is needed to use the free plan."}
+- {id: E02, title: Trial length, text: "Strideon Plus comes with a 14-day free trial. The trial needs a payment method and renews into a paid plan unless cancelled."}
+- {id: E03, title: Price India, markets: [IN], text: "Strideon Plus costs ₹299 a month or ₹1,999 a year in India, taxes included."}
+- {id: E04, title: Price US, markets: [US], text: "Strideon Plus costs $7.99 a month or $49.99 a year in the United States, before tax."}
+- {id: E05, title: Refunds, text: "Customers who buy a yearly plan can get a full refund within 30 days of purchase."}
+- {id: E06, title: Workout library, text: "The Plus library has 640 guided workouts across running, strength, yoga and mobility. New sessions are added every week."}
+- {id: E07, title: Short sessions, text: "210 guided sessions last 10 minutes or less and need no equipment."}
+- {id: E08, title: Coaches, text: "All workouts are written by 18 certified coaches. Each coach holds a recognised personal training certificate."}
+- {id: E09, title: Consistency study, until: 2027-06-30, text: "In a 12-week study of 1,204 new members, people who followed a training plan exercised 2.4 times a week on average, against 1.5 times for people without a plan."}
+- {id: E10, title: 5K study, until: 2027-03-31, text: "68% of beginners who completed the 8-week running plan ran 5 km without stopping. The study followed 412 beginners who finished the plan."}
+- {id: E11, title: Weight, text: "Strideon has not run any study on weight loss. No weight result may be stated or implied."}
+- {id: E12, title: Medical, text: "Strideon is a fitness app and not a medical device. It does not diagnose, treat or cure any condition, including back pain, diabetes or anxiety."}
+- {id: E13, title: Store rating, until: 2027-01-31, text: "The app is rated 4.6 out of 5 on Google Play from 38,000 ratings, checked in December 2026."}
+- {id: E14, title: Downloads, text: "Strideon has been downloaded more than 2 million times worldwide."}
+- {id: E15, title: Offline, text: "Plus members can download workouts and use them offline with no internet connection."}
+- {id: E16, title: Watches, text: "Strideon syncs with Wear OS watches and Apple Watch. Heart rate is read from the watch during a workout."}
+- {id: E17, title: Unsupported devices, text: "Fitbit and Garmin devices are not supported today."}
+- {id: E18, title: Privacy, text: "Strideon does not sell personal data. Location is used only while a run is being recorded and can be turned off."}
+- {id: E19, title: Ads, text: "Strideon Plus has no ads. The free plan shows ads between workouts."}
+- {id: E20, title: Family plan, markets: [US], text: "The family plan covers up to 5 people for $79.99 a year in the United States."}
+- {id: E21, title: Diwali offer, markets: [IN], until: 2026-11-15, text: "Diwali offer in India: 50% off the first year of Strideon Plus."}
+- {id: E22, title: New Year offer, until: 2027-01-15, text: "New Year offer: 40% off the first year of Strideon Plus for new members."}
+- {id: E23, title: Student discount, markets: [US], text: "Verified students in the United States pay half price for Strideon Plus."}
+- {id: E24, title: Languages, text: "The app and its audio coaching are available in 9 languages, including Hindi, Tamil, Spanish and English."}
+- {id: E25, title: Cancel, text: "Members can cancel their subscription at any time from the settings screen in two taps. Access continues until the end of the paid period."}
+- {id: E26, title: Adaptive plans, text: "Training plans adjust each week based on completed sessions and how hard the member says they felt."}
+- {id: E27, title: Audio, text: "Audio coaching plays over the member's own music from Spotify or any other music app."}
+- {id: E28, title: Award, until: 2026-06-30, text: "Named Health App of the Year 2025 by the App Makers Guild."}
+- {id: E29, title: Support, text: "Customer support answers by email within 24 hours on working days. There is no phone support."}
+- {id: E30, title: Accessibility, text: "Every workout video has captions, and the app works with screen readers."}
+- {id: E31, title: Reminders, text: "Members can set workout reminders for any day and time. Reminders are off until the member turns them on."}
+- {id: E32, title: Pregnancy, text: "Strideon has no workouts designed for pregnancy. Pregnant members are told to speak to a doctor first."}

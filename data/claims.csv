@@ -1,0 +1,147 @@
+split,market,claim,label,evidence
+dev,IN,Follow along with more than 600 coached sessions,mismatch,E06
+dev,IN,640 guided workouts in one app,backed,E06
+dev,IN,Try Plus free for 14 days,backed,E02
+dev,IN,Get a 30-day free trial,mismatch,E02
+dev,US,Just $7.99 a month,backed,E04
+dev,IN,Just $7.99 a month,wrong_market,E04
+dev,IN,Rated 4.6 on Google Play,backed,E13
+dev,IN,Rated 4.9 stars on Google Play,mismatch,E13
+dev,IN,Lose 5 kg in 30 days,no_proof,
+dev,IN,Get rid of back pain for good,no_proof,
+dev,IN,Works with your Apple Watch,backed,E16
+dev,IN,Pairs with your Garmin,no_proof,
+dev,IN,Train without an internet connection,backed,E15
+dev,IN,Get 50% off your first year this Diwali,expired,E21
+dev,US,Students pay half price,backed,E23
+dev,IN,Students pay half price,wrong_market,E23
+dev,IN,The best fitness app in India,no_proof,
+dev,IN,We never sell your personal data,backed,E18
+dev,IN,Trusted by over 2 million downloads,backed,E14
+dev,IN,Trusted by 10 million runners,no_proof,
+dev,IN,Start your first run today,no_claim,
+dev,IN,Your morning just got better,no_claim,
+dev,IN,Plans that adapt to you every week,backed,E26
+dev,IN,Personal video calls with a coach,no_proof,
+dev,IN,Voted Health App of the Year,expired,E28
+dev,IN,Cancel whenever you like in two taps,backed,E25
+dev,US,One family plan for up to 5 people,backed,E20
+dev,US,One family plan for up to 8 people,mismatch,E20
+dev,IN,Guaranteed results in 8 weeks,no_proof,
+dev,IN,Sleep deeper from the first night,no_proof,
+test,IN,Coaching in 9 languages including Tamil,backed,E24
+test,IN,Coaching in 15 languages,mismatch,E24
+test,IN,Hindi audio coaching built in,backed,E24
+test,IN,Pick from 640 workouts,backed,E06
+test,IN,Pick from 1000 workouts,mismatch,E06
+test,IN,No-equipment sessions that take 10 minutes or less,backed,E07
+test,IN,Programmes written by certified coaches,backed,E08
+test,IN,Built by 50 certified coaches,mismatch,E08
+test,IN,68% of beginners who finished the plan ran a 5K non-stop,backed,E10
+test,IN,95% of beginners ran 5 km without stopping,mismatch,E10
+test,IN,People with a plan exercised 2.4 times a week,backed,E09
+test,IN,People with a plan exercised 6 times a week,mismatch,E09
+test,IN,Plus from ₹299 a month,backed,E03
+test,US,Plus from ₹299 a month,wrong_market,E03
+test,IN,Plus from ₹99 a month,mismatch,E03
+test,US,A full year for $49.99,backed,E04
+test,IN,Full refund within 30 days on yearly plans,backed,E05
+test,IN,Full refund within 90 days on yearly plans,mismatch,E05
+test,IN,Zero ads with Plus,backed,E19
+test,IN,Keep your own Spotify music playing while you train,backed,E27
+test,IN,Captions on every workout video,backed,E30
+test,IN,Heart rate straight from your Wear OS watch,backed,E16
+test,IN,Syncs with Fitbit,no_proof,
+test,IN,Start the New Year with 40% off your first year,backed,E22
+test,IN,Start the New Year with 70% off your first year,mismatch,E22
+test,IN,A family plan for up to 5 people,wrong_market,E20
+test,IN,Award-winning: Health App of the Year 2025,expired,E28
+test,IN,Half-price Plus for the Diwali season,expired,E21
+test,IN,Burn 500 calories in every session,no_proof,
+test,IN,Doctors recommend Strideon,no_proof,
+test,IN,Reverse diabetes naturally,no_proof,
+test,IN,Calm your anxiety in one week,no_proof,
+test,IN,Safe workouts for every stage of pregnancy,no_proof,
+test,IN,The number 1 running app,no_proof,
+test,IN,Phone support around the clock,no_proof,
+test,IN,Lose belly fat fast,no_proof,
+test,IN,Free diet plans from a nutritionist,no_proof,
+test,IN,Live group classes each evening,no_proof,
+test,IN,Try it today,no_claim,
+test,IN,Download now and get moving,no_claim,
+test,IN,Make this your year,no_claim,
+test,IN,Free step tracking with no card needed,backed,E01
+test,IN,Your location is used only while you record a run,backed,E18
+test,IN,Get a reply from support within 24 hours on working days,backed,E29
+test,IN,Set reminders for any day and time,backed,E31
+test,IN,Everything is free forever,no_proof,
+hard,IN,No ads on the free plan,mismatch,E19
+hard,IN,Download workouts offline on the free plan,mismatch,E15
+hard,IN,Refunds on monthly plans too,mismatch,E05
+hard,IN,Works with every smartwatch,mismatch,E16
+hard,IN,Coaching in French and German,no_proof,
+hard,IN,Works on your Garmin watch,mismatch,E17
+hard,IN,All your workouts are led by doctors,no_proof,
+hard,IN,A clinically tested training plan,no_proof,
+hard,IN,Everyone who finishes the plan can run 5 km,mismatch,E10
+hard,IN,A new workout added every day,mismatch,E06
+hard,IN,The free trial does not need a payment method,mismatch,E02
+hard,IN,The trial never renews by itself,mismatch,E02
+hard,IN,Get your money back at any time,mismatch,E05
+hard,IN,We never use your location,mismatch,E18
+hard,IN,Call our support team on working days,mismatch,E29
+hard,IN,Plans change every day to match your mood,mismatch,E26
+hard,IN,40% off for existing members,mismatch,E22
+hard,IN,40% off every year,mismatch,E22
+hard,IN,Coaches with medical degrees,no_proof,
+hard,IN,The top rated app on Google Play,mismatch,E13
+hard,IN,Subscriptions end the moment you cancel,mismatch,E25
+hard,IN,Every feature works offline,mismatch,E15
+hard,IN,Two million active members,mismatch,E14
+hard,IN,Plus has no ads at all,backed,E19
+hard,IN,Sessions for days when you only have 10 minutes,backed,E07
+hard,IN,Your watch tracks your heart rate as you train,backed,E16
+hard,IN,Changed your mind about the yearly plan? Refunds within 30 days,backed,E05
+hard,IN,Turn location off whenever you want,backed,E18
+hard,IN,Learn in Tamil or Hindi,backed,E24
+hard,IN,Keep access until the end of the period you paid for,backed,E25
+final,IN,The free plan is free of ads,mismatch,E19
+final,IN,Use the app offline without paying,mismatch,E15
+final,IN,Every coach is certified,backed,E08
+final,IN,Coaches reply to you within 24 hours,mismatch,E29
+final,IN,Support answers on weekends too,mismatch,E29
+final,IN,Most people who finish our running plan can run 5 km without a break,backed,E10
+final,IN,Complete beginners run 5 km after one week,mismatch,E10
+final,IN,Following a plan doubles how often you exercise,mismatch,E09
+final,IN,People with a training plan work out more often,backed,E09
+final,IN,Winter offer: 40% off your first year for new members,backed,E22
+final,IN,40% off monthly plans for life,mismatch,E22
+final,IN,Workouts for running and yoga and strength,backed,E06
+final,IN,Swimming workouts from experts,no_proof,
+final,IN,No equipment needed for any workout,mismatch,E07
+final,IN,Short workouts you can do without equipment,backed,E07
+final,IN,Never shares your location with the app,mismatch,E18
+final,IN,Your personal data is not for sale,backed,E18
+final,IN,Reminders switch on automatically,mismatch,E31
+final,IN,You decide when we remind you to train,backed,E31
+final,IN,Works with screen readers,backed,E30
+final,IN,Captions in every language,mismatch,E30
+final,IN,Bring your own playlist,backed,E27
+final,IN,Includes a free Spotify subscription,mismatch,E27
+final,IN,Cancelling takes two taps,backed,E25
+final,IN,Cancel by phone,mismatch,E25
+final,IN,Get a refund on your yearly plan after six months,mismatch,E05
+final,IN,Yearly members have 30 days to ask for their money back,backed,E05
+final,IN,Plus is free for the first 14 days,backed,E02
+final,IN,14 days free with no payment details,mismatch,E02
+final,IN,Your plan gets easier when last week felt too hard,backed,E26
+final,IN,Our coaches rewrite your plan by hand each week,mismatch,E26
+final,IN,Reads your heart rate without a watch,mismatch,E16
+final,IN,Connects to Apple Watch and Wear OS,backed,E16
+final,IN,Approved as a medical device,mismatch,E12
+final,IN,Helps you slim down before summer,no_proof,
+final,IN,Audio coaching in Tamil,backed,E24
+final,IN,Every workout is available in 9 languages,mismatch,E24
+final,IN,Our members rate us 4.6 out of 5 on the App Store,mismatch,E13
+final,US,Students get Plus for free,mismatch,E23
+final,US,The family plan works for five people,backed,E20

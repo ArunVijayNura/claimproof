@@ -1,0 +1,5 @@
+set,method,risky_let_through,good_waiting,n_risky,n_good
+test,Search + rules,0.0,0.0,24,22
+test,Search + rules + proof check,0.0,0.2273,24,22
+final,Search + rules,0.4783,0.1176,23,17
+final,Search + rules + proof check,0.0,0.3529,23,17
